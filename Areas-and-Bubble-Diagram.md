@@ -1,6 +1,6 @@
 Where is this place in the world? this is located in a old hospital building What happened here recently? The hospital was abandon because of a incident that left many dead What is about to happen? your about go there to see what could have cause the incident What should the player be on the lookout for? The so be on the look out for ammo or health the help them survive What here is powerful or valuable? there are many powerful demons lurking in the remains of this hospital waiting for a chance to attack Who’s really in control here? The Demons feel that they are the one in control prove them wrong. What here is not what it appears to be? The it self it not what it appears to be have paths that should not be there and looking more warp and twisted
 
-<img width="990" height="889" alt="Screenshot 2026-04-06 160332" src="https://github.com/user-attachments/assets/bf037519-25f8-42b0-acd8-ac2193ae4ef1" />
+<img width="968" height="880" alt="Screenshot 2026-04-06 165902" src="https://github.com/user-attachments/assets/24a5d9e1-8947-4b60-a7f4-6ce834c0c80e" />
 
 
 Main Hallway
