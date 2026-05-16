@@ -19,7 +19,7 @@ Enemies:
 
 1x Demon1(melee)
 
-4x Hell knight (melee)
+5x Hell knight (melee)
 
 1x Tarbaby (melee)
 
