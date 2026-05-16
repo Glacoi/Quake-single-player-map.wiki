@@ -1,1 +1,2 @@
-Temp
+I used one wads to try to get the theme I was going for. You can see the wad I used on the credits page. I did the lighting and textures after I did my greybox because I wanted to design it first before I textured it fit the hospital feel I was going for.
+<img width="443" height="457" alt="Screenshot 2026-05-11 133428" src="https://github.com/user-attachments/assets/712b79b2-3792-474e-98eb-c218e7ca1dc2" />
